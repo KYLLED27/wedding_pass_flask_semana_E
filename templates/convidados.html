@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Convidados | Wedding Pass{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <div>
+        <h1 class="page-title mb-0">Convidados</h1>
+        <p class="text-secondary mb-0">Listar geraldo evento</p>
+    </div>
+
+    {% if session.get("perfil") == "admin" %}
+        <a class="btn btn-primary" href="{{('convidados.cadastro_page') }}">Novo</a>
+    {% endif %}
+</div>

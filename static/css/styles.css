@@ -1,0 +1,47 @@
+body {
+    background: #f6f8fb;
+    font-size: 16px;
+}
+
+.card {
+    border-radius: 18px;
+}
+
+.btn,
+.form-control,
+.form-select {
+    min-height: 1.5rem;
+    border-radius: 12px;
+}
+
+.page-title {
+    font-size: 1.5rem ;
+    font-weight: 700;
+}
+
+.text-small {
+    font-size: 0.9rem;
+}
+
+.status-badge {
+    border-radius: 999px;
+    padding: 0.45rem 0.75rem;
+    font-weight: 600;
+}
+
+.status-confirmado {
+    background: #d1e7dd;
+}
+.status-pendente {
+    background: #fff3cd;
+    color: #664d03;
+}
+
+.main-wrapper {
+    min-height: 100vh;
+}
+
+.bottom-space {
+    padding-bottom: 80px;
+}
+
